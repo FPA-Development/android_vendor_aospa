@@ -25,7 +25,7 @@
   <project path="device/xiaomi/zorn" name="FPA-Development/android_device_xiaomi_zorn" remote="github" revision="celerity" />
   <project path="device/xiaomi/sm8650-common" name="FPA-Development/android_device_xiaomi_sm8650-common" remote="github" revision="celerity" />
   <project path="device/xiaomi/zorn-miuicamera" name="FPA-Development/android_device_xiaomi_zorn-miuicamera" remote="github" revision="lineage-24.0" />
-  <project path="hardware/xiaomi" name="LineageOS/android_hardware_xiaomi" remote="github" revision="lineage-24.0" />
+  <project path="hardware/xiaomi" name="FPA-Development/android_hardware_xiaomi" remote="github" revision="celerity" />
   <project path="kernel/xiaomi/sm8650" name="FPA-Development/android_kernel_xiaomi_sm8650" remote="github" revision="lineage-24.0" />
   <project path="kernel/xiaomi/sm8650-devicetrees" name="FPA-Development/android_kernel_xiaomi_sm8650-devicetrees" remote="github" revision="lineage-24.0" />
   <project path="kernel/xiaomi/sm8650-modules" name="FPA-Development/android_kernel_xiaomi_sm8650-modules" remote="github" revision="lineage-24.0" />
